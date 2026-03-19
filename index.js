@@ -109,6 +109,6 @@ function tsp(cities) {
 
 const result = tsp(cities.kaupungit);
 
-console.log("optimaalinen reitti:");
+console.log("reitti:");
 console.log(result.route.join(" > "));
 console.log("matka:", result.distance.toFixed(2), "km");
